@@ -7,7 +7,7 @@ app.use(cors());
 app.get("/api/message", (req, res) => {
   res.json({
     status: "success",
-    message: "Hello Sid/Sagar this from Backend Node JS!"
+    message: "Hello Sid this from Backend Node JS!"
   });
 });
 
